@@ -86,3 +86,4 @@ Longer-form writing.
 
 * [Agents should create their own environments](./essays/agents-should-create-their-own-environments.md)
 * [It is hard to slow down](./essays/it-is-hard-to-slow-down.md)
+* [The glass stack](./essays/the-glass-stack.md)
